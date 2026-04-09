@@ -11,8 +11,11 @@
 
 ## 🚀 Download
 
-👉 **Available on the App Store**  
-(Add your App Store link here)
+<p align="left">
+  <a href="https://apps.apple.com/us/app/tme-log-viewer/id6758308661?mt=12">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="60">
+  </a>
+</p>
 
 ---
 
