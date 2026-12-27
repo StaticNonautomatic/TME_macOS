@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help
+    url: https://tmelog.app/help
+    about: How to open logs, write profiles and connect Claude Code
+  - name: Discussions
+    url: https://github.com/StaticNonautomatic/TME_macOS/discussions
+    about: Questions, ideas, and everything else

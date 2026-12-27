@@ -1,0 +1,34 @@
+name: Something is broken
+description: TME crashed, misread a log, or did something odd
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling me! **Everything here is public,** so please take names, passwords, keys and other private data out of log lines and pictures.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: I opened a log, and… (dramatic storytelling is welcome)
+    validations:
+      required: true
+  - type: textarea
+    id: lines
+    attributes:
+      label: A few lines of the log
+      description: Only if it’s about reading a log. Without private data, please.
+      render: text
+  - type: textarea
+    id: profile
+    attributes:
+      label: Your pattern and time format
+      description: Only if you use your own profile.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions of TME and macOS
+      placeholder: TME 1.1.1, macOS 26.1
+    validations:
+      required: true
